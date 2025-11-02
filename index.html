@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Mesas de Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+</head><body>
+    <h1>Gestión de Mesas</h1>
+    <div class="controls">
+        <div class="control-group">
+            <h2>Crear Lugar</h2>
+            <input type="text" id="venue-name" placeholder="Nombre del lugar">
+            <input type="number" id="venue-width" placeholder="Ancho (m)">
+            <input type="number" id="venue-height" placeholder="Alto (m)">
+            <button id="create-venue">Crear Lugar</button>
+            <div id="venue-edit-actions" class="edit-actions">
+                <button id="update-venue" class="edit-btn">Actualizar Lugar</button>
+                <button id="delete-venue" class="delete-btn">Eliminar Lugar</button>
+            </div>
+        </div>
+        <div class="control-group">
+            <h2>Crear Mesa</h2>
+            <label for="venue-select">Asignar a Lugar:</label>
+            <select id="venue-select" required></select>
+            <input type="text" id="table-name" placeholder="Nombre de la mesa">
+            <input type="number" id="table-width" placeholder="Ancho (m)">
+            <input type="number" id="table-height" placeholder="Alto (m)">
+            <button id="create-table">Crear Mesa</button>
+            <div id="table-edit-actions" class="edit-actions">
+                <button id="update-table" class="edit-btn">Actualizar Mesa</button>
+                <button id="delete-table" class="delete-btn">Eliminar Mesa</button>
+            </div>
+        </div>
+    </div>
+    <div id="venue-container" class="venue-container">
+        <!-- El lugar y las mesas se generarán aquí -->
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
